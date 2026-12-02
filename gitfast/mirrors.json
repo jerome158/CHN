@@ -9,7 +9,7 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 114.87,
+      "response_time": 426.1,
       "message": "可用"
     },
     {
@@ -21,7 +21,7 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 133.48,
+      "response_time": 468.76,
       "message": "可用"
     },
     {
@@ -33,7 +33,7 @@
       "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 792.38,
+      "response_time": 607.71,
       "message": "可用"
     },
     {
@@ -45,20 +45,8 @@
       "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 894.18,
+      "response_time": 628.4,
       "message": "可用"
-    },
-    {
-      "name": "GitHub搜索: ghproxy",
-      "url": "https://raw.githubusercontent.com/",
-      "prefix": "https://raw.githubusercontent.com/",
-      "type": "discovered",
-      "source": "github:ojso/ghproxy",
-      "description": "通过搜索发现 - 来源: github:ojso/ghproxy",
-      "available": false,
-      "status_code": 404,
-      "response_time": 78.75,
-      "message": "状态码: 404"
     },
     {
       "name": "GitHub搜索: ghproxy",
@@ -69,8 +57,32 @@
       "description": "通过搜索发现 - 来源: github:ojso/ghproxy",
       "available": false,
       "status_code": 618,
-      "response_time": 88.88,
+      "response_time": 28.72,
       "message": "状态码: 618"
+    },
+    {
+      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
+      "url": "https://raw.githubusercontent.com/",
+      "prefix": "https://raw.githubusercontent.com/",
+      "type": "discovered",
+      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "available": false,
+      "status_code": 404,
+      "response_time": 30.56,
+      "message": "状态码: 404"
+    },
+    {
+      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
+      "url": "https://ghproxy.cn/",
+      "prefix": "https://ghproxy.cn/",
+      "type": "discovered",
+      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "available": false,
+      "status_code": 405,
+      "response_time": 699.92,
+      "message": "状态码: 405"
     },
     {
       "name": "GitHub镜像加速 - GitClone",
@@ -81,7 +93,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1081.72,
+      "response_time": 1213.23,
       "message": "状态码: 502"
     },
     {
@@ -93,7 +105,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1085.34,
+      "response_time": 1288.06,
       "message": "状态码: 502"
     },
     {
@@ -105,7 +117,7 @@
       "description": "GitHub镜像加速 - Gitee镜像 - GitHub加速镜像",
       "available": false,
       "status_code": 404,
-      "response_time": 3107.32,
+      "response_time": 2341.15,
       "message": "状态码: 404"
     },
     {
@@ -191,11 +203,23 @@
       "status_code": null,
       "response_time": null,
       "message": "HTTPSConnectionPool(host='claude-code-mirror.qingb"
+    },
+    {
+      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
+      "url": "https://ghproxy.net/",
+      "prefix": "https://ghproxy.net/",
+      "type": "discovered",
+      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "available": false,
+      "status_code": null,
+      "response_time": null,
+      "message": "超时"
     }
   ],
-  "last_updated": "2026-12-01T06:18:21.519894",
-  "total_count": 16,
+  "last_updated": "2026-12-02T13:23:47.923776",
+  "total_count": 18,
   "available_count": 4,
-  "static_count": 7,
-  "discovered_count": 9
+  "static_count": 6,
+  "discovered_count": 11
 }
