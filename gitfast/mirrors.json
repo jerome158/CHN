@@ -1,27 +1,15 @@
 {
   "mirrors": [
     {
-      "name": "GitHub镜像加速 - FastGit",
-      "url": "https://hub.fastgit.xyz",
-      "prefix": "https://hub.fastgit.xyz/",
+      "name": "GitHub镜像加速 - ghproxy.com",
+      "url": "https://ghproxy.com",
+      "prefix": "https://ghproxy.com/",
       "type": "static",
       "source": "unknown",
-      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
+      "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 221.86,
-      "message": "可用"
-    },
-    {
-      "name": "GitHub镜像加速 - FastGit",
-      "url": "https://hub.fastgit.xyz",
-      "prefix": "https://hub.fastgit.xyz/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
-      "available": true,
-      "status_code": 200,
-      "response_time": 326.02,
+      "response_time": 100.42,
       "message": "可用"
     },
     {
@@ -33,44 +21,32 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 416.33,
+      "response_time": 155.75,
       "message": "可用"
     },
     {
-      "name": "GitHub镜像加速 - ghproxy.com",
-      "url": "https://ghproxy.com",
-      "prefix": "https://ghproxy.com/",
+      "name": "GitHub镜像加速 - FastGit",
+      "url": "https://hub.fastgit.xyz",
+      "prefix": "https://hub.fastgit.xyz/",
       "type": "static",
       "source": "unknown",
-      "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
+      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 447.18,
+      "response_time": 509.51,
       "message": "可用"
     },
     {
-      "name": "GitHub搜索: MirrorProxy",
-      "url": "https://raw.githubusercontent.com/",
-      "prefix": "https://raw.githubusercontent.com/",
-      "type": "discovered",
-      "source": "github:inbjo/MirrorProxy",
-      "description": "通过搜索发现 - 来源: github:inbjo/MirrorProxy",
-      "available": false,
-      "status_code": 404,
-      "response_time": 18.75,
-      "message": "状态码: 404"
-    },
-    {
-      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
-      "url": "https://ghproxy.cn/",
-      "prefix": "https://ghproxy.cn/",
-      "type": "discovered",
-      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
-      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
-      "available": false,
-      "status_code": 405,
-      "response_time": 529.58,
-      "message": "状态码: 405"
+      "name": "GitHub镜像加速 - FastGit",
+      "url": "https://hub.fastgit.xyz",
+      "prefix": "https://hub.fastgit.xyz/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
+      "available": true,
+      "status_code": 200,
+      "response_time": 538.47,
+      "message": "可用"
     },
     {
       "name": "GitHub镜像加速 - GitClone",
@@ -81,7 +57,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 928.39,
+      "response_time": 1060.29,
       "message": "状态码: 502"
     },
     {
@@ -93,7 +69,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1228.82,
+      "response_time": 1116.84,
       "message": "状态码: 502"
     },
     {
@@ -105,10 +81,34 @@
       "description": "GitHub镜像加速 - Gitee镜像 - GitHub加速镜像",
       "available": false,
       "status_code": 404,
-      "response_time": 1757.28,
+      "response_time": 2615.74,
       "message": "状态码: 404"
     },
     {
+      "name": "GitHub镜像加速 - GitProxy",
+      "url": "https://ghproxy.net",
+      "prefix": "https://ghproxy.net/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
+      "available": false,
+      "status_code": 403,
+      "response_time": 4269.99,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub镜像加速 - GitProxy",
+      "url": "https://ghproxy.net",
+      "prefix": "https://ghproxy.net/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
+      "available": false,
+      "status_code": 403,
+      "response_time": 5824.98,
+      "message": "状态码: 403"
+    },
+    {
       "name": "GitHub镜像加速 - ghproxy",
       "url": "https://mirror.ghproxy.com",
       "prefix": "https://mirror.ghproxy.com/",
@@ -133,18 +133,6 @@
       "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
     },
     {
-      "name": "GitHub镜像加速 - GitProxy",
-      "url": "https://ghproxy.net",
-      "prefix": "https://ghproxy.net/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='ghproxy.net', port=443):"
-    },
-    {
       "name": "GitHub镜像加速 - ghproxy",
       "url": "https://mirror.ghproxy.com",
       "prefix": "https://mirror.ghproxy.com/",
@@ -169,45 +157,21 @@
       "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
     },
     {
-      "name": "GitHub镜像加速 - GitProxy",
-      "url": "https://ghproxy.net",
-      "prefix": "https://ghproxy.net/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='ghproxy.net', port=443):"
-    },
-    {
-      "name": "GitHub搜索: MirrorProxy",
-      "url": "https://mirror.example.com/",
-      "prefix": "https://mirror.example.com/",
+      "name": "GitHub搜索: claude-code-mirror",
+      "url": "https://claude-code-mirror.qingbo-my.workers.dev/",
+      "prefix": "https://claude-code-mirror.qingbo-my.workers.dev/",
       "type": "discovered",
-      "source": "github:inbjo/MirrorProxy",
-      "description": "通过搜索发现 - 来源: github:inbjo/MirrorProxy",
+      "source": "github:esyion/claude-code-mirror",
+      "description": "通过搜索发现 - 来源: github:esyion/claude-code-mirror",
       "available": false,
       "status_code": null,
       "response_time": null,
-      "message": "HTTPSConnectionPool(host='mirror.example.com', por"
-    },
-    {
-      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
-      "url": "https://ghproxy.net/",
-      "prefix": "https://ghproxy.net/",
-      "type": "discovered",
-      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
-      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='ghproxy.net', port=443):"
+      "message": "HTTPSConnectionPool(host='claude-code-mirror.qingb"
     }
   ],
-  "last_updated": "2026-12-06T22:32:04.691736",
-  "total_count": 17,
+  "last_updated": "2026-12-08T04:43:51.159410",
+  "total_count": 14,
   "available_count": 4,
-  "static_count": 6,
-  "discovered_count": 10
+  "static_count": 7,
+  "discovered_count": 7
 }
