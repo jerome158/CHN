@@ -9,7 +9,19 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 456.42,
+      "response_time": 299.71,
+      "message": "可用"
+    },
+    {
+      "name": "GitHub镜像加速 - FastGit",
+      "url": "https://hub.fastgit.xyz",
+      "prefix": "https://hub.fastgit.xyz/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
+      "available": true,
+      "status_code": 200,
+      "response_time": 317.49,
       "message": "可用"
     },
     {
@@ -21,7 +33,7 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 463.58,
+      "response_time": 401.96,
       "message": "可用"
     },
     {
@@ -33,32 +45,8 @@
       "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 551.96,
+      "response_time": 536.87,
       "message": "可用"
-    },
-    {
-      "name": "GitHub镜像加速 - FastGit",
-      "url": "https://hub.fastgit.xyz",
-      "prefix": "https://hub.fastgit.xyz/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
-      "available": true,
-      "status_code": 200,
-      "response_time": 616.39,
-      "message": "可用"
-    },
-    {
-      "name": "GitHub搜索: mirror-lens",
-      "url": "https://raw.githubusercontent.com/",
-      "prefix": "https://raw.githubusercontent.com/",
-      "type": "discovered",
-      "source": "github:zggnh12345/mirror-lens",
-      "description": "通过搜索发现 - 来源: github:zggnh12345/mirror-lens",
-      "available": false,
-      "status_code": 404,
-      "response_time": 29.38,
-      "message": "状态码: 404"
     },
     {
       "name": "GitHub镜像加速 - GitClone",
@@ -69,7 +57,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1371.81,
+      "response_time": 2044.31,
       "message": "状态码: 502"
     },
     {
@@ -81,7 +69,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1404.34,
+      "response_time": 2312.27,
       "message": "状态码: 502"
     },
     {
@@ -93,7 +81,7 @@
       "description": "GitHub镜像加速 - Gitee镜像 - GitHub加速镜像",
       "available": false,
       "status_code": 404,
-      "response_time": 4756.93,
+      "response_time": 4098.73,
       "message": "状态码: 404"
     },
     {
@@ -167,23 +155,11 @@
       "status_code": null,
       "response_time": null,
       "message": "超时"
-    },
-    {
-      "name": "GitHub搜索: claude-code-mirror",
-      "url": "https://claude-code-mirror.qingbo-my.workers.dev/",
-      "prefix": "https://claude-code-mirror.qingbo-my.workers.dev/",
-      "type": "discovered",
-      "source": "github:esyion/claude-code-mirror",
-      "description": "通过搜索发现 - 来源: github:esyion/claude-code-mirror",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='claude-code-mirror.qingb"
     }
   ],
-  "last_updated": "2026-12-10T06:00:14.274827",
-  "total_count": 15,
+  "last_updated": "2026-12-11T07:52:15.855308",
+  "total_count": 13,
   "available_count": 4,
   "static_count": 7,
-  "discovered_count": 8
+  "discovered_count": 6
 }
