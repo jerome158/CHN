@@ -9,7 +9,7 @@
       "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 448.91,
+      "response_time": 482.47,
       "message": "可用"
     },
     {
@@ -21,7 +21,7 @@
       "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
       "available": true,
       "status_code": 200,
-      "response_time": 456.04,
+      "response_time": 612.91,
       "message": "可用"
     },
     {
@@ -33,44 +33,20 @@
       "description": "通过搜索发现 - 来源: github:TelegaVPN/telegavpn.github.io",
       "available": false,
       "status_code": 404,
-      "response_time": 48.91,
+      "response_time": 72.08,
       "message": "状态码: 404"
     },
     {
-      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
-      "url": "https://ghproxy.net/",
-      "prefix": "https://ghproxy.net/",
+      "name": "GitHub搜索: CF-GH-Proxy",
+      "url": "https://api.github.com/",
+      "prefix": "https://api.github.com/",
       "type": "discovered",
-      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
-      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "source": "github:qfmc7040/CF-GH-Proxy",
+      "description": "通过搜索发现 - 来源: github:qfmc7040/CF-GH-Proxy",
       "available": false,
-      "status_code": 403,
-      "response_time": 345.4,
-      "message": "状态码: 403"
-    },
-    {
-      "name": "GitHub镜像加速 - GitProxy",
-      "url": "https://ghproxy.net",
-      "prefix": "https://ghproxy.net/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
-      "available": false,
-      "status_code": 403,
-      "response_time": 347.69,
-      "message": "状态码: 403"
-    },
-    {
-      "name": "GitHub镜像加速 - GitProxy",
-      "url": "https://ghproxy.net",
-      "prefix": "https://ghproxy.net/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
-      "available": false,
-      "status_code": 403,
-      "response_time": 382.98,
-      "message": "状态码: 403"
+      "status_code": 404,
+      "response_time": 88.74,
+      "message": "状态码: 404"
     },
     {
       "name": "GitHub镜像加速 - ghproxy.com",
@@ -81,7 +57,43 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 446.47,
+      "response_time": 275.09,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub镜像加速 - GitProxy",
+      "url": "https://ghproxy.net",
+      "prefix": "https://ghproxy.net/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
+      "available": false,
+      "status_code": 403,
+      "response_time": 405.5,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub搜索: github-ghproxy-chrome",
+      "url": "https://ghproxy.com/",
+      "prefix": "https://ghproxy.com/",
+      "type": "discovered",
+      "source": "github:ECHOUniverse/github-ghproxy-chrome",
+      "description": "通过搜索发现 - 来源: github:ECHOUniverse/github-ghproxy-chrome",
+      "available": false,
+      "status_code": 403,
+      "response_time": 457.88,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub镜像加速 - GitProxy",
+      "url": "https://ghproxy.net",
+      "prefix": "https://ghproxy.net/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
+      "available": false,
+      "status_code": 403,
+      "response_time": 472.01,
       "message": "状态码: 403"
     },
     {
@@ -93,7 +105,7 @@
       "description": "通过搜索发现 - 来源: github:TelegaVPN/telegavpn.github.io",
       "available": false,
       "status_code": 404,
-      "response_time": 467.02,
+      "response_time": 532.2,
       "message": "状态码: 404"
     },
     {
@@ -105,7 +117,7 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 521.01,
+      "response_time": 568.49,
       "message": "状态码: 403"
     },
     {
@@ -117,7 +129,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1225.95,
+      "response_time": 1177.68,
       "message": "状态码: 502"
     },
     {
@@ -129,7 +141,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1478.22,
+      "response_time": 1430.16,
       "message": "状态码: 502"
     },
     {
@@ -141,73 +153,73 @@
       "description": "GitHub镜像加速 - Gitee镜像 - GitHub加速镜像",
       "available": false,
       "status_code": 404,
-      "response_time": 1913.31,
+      "response_time": 1923.46,
       "message": "状态码: 404"
     },
     {
-      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
-      "url": "https://ghproxy.cn/",
-      "prefix": "https://ghproxy.cn/",
+      "name": "GitHub镜像加速 - ghproxy",
+      "url": "https://mirror.ghproxy.com",
+      "prefix": "https://mirror.ghproxy.com/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - ghproxy - GitHub加速镜像",
+      "available": false,
+      "status_code": null,
+      "response_time": null,
+      "message": "HTTPSConnectionPool(host='mirror.ghproxy.com', por"
+    },
+    {
+      "name": "GitHub镜像加速 - moeyy",
+      "url": "https://gh.api.99988866.xyz",
+      "prefix": "https://gh.api.99988866.xyz/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - moeyy - GitHub加速镜像",
+      "available": false,
+      "status_code": null,
+      "response_time": null,
+      "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
+    },
+    {
+      "name": "GitHub镜像加速 - ghproxy",
+      "url": "https://mirror.ghproxy.com",
+      "prefix": "https://mirror.ghproxy.com/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - ghproxy - GitHub加速镜像",
+      "available": false,
+      "status_code": null,
+      "response_time": null,
+      "message": "HTTPSConnectionPool(host='mirror.ghproxy.com', por"
+    },
+    {
+      "name": "GitHub镜像加速 - moeyy",
+      "url": "https://gh.api.99988866.xyz",
+      "prefix": "https://gh.api.99988866.xyz/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - moeyy - GitHub加速镜像",
+      "available": false,
+      "status_code": null,
+      "response_time": null,
+      "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
+    },
+    {
+      "name": "GitHub搜索: github-ghproxy-chrome",
+      "url": "https://mirror.ghproxy.com/",
+      "prefix": "https://mirror.ghproxy.com/",
       "type": "discovered",
-      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
-      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
-      "available": false,
-      "status_code": 405,
-      "response_time": 2512.31,
-      "message": "状态码: 405"
-    },
-    {
-      "name": "GitHub镜像加速 - ghproxy",
-      "url": "https://mirror.ghproxy.com",
-      "prefix": "https://mirror.ghproxy.com/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - ghproxy - GitHub加速镜像",
+      "source": "github:ECHOUniverse/github-ghproxy-chrome",
+      "description": "通过搜索发现 - 来源: github:ECHOUniverse/github-ghproxy-chrome",
       "available": false,
       "status_code": null,
       "response_time": null,
       "message": "HTTPSConnectionPool(host='mirror.ghproxy.com', por"
-    },
-    {
-      "name": "GitHub镜像加速 - moeyy",
-      "url": "https://gh.api.99988866.xyz",
-      "prefix": "https://gh.api.99988866.xyz/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - moeyy - GitHub加速镜像",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
-    },
-    {
-      "name": "GitHub镜像加速 - ghproxy",
-      "url": "https://mirror.ghproxy.com",
-      "prefix": "https://mirror.ghproxy.com/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - ghproxy - GitHub加速镜像",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='mirror.ghproxy.com', por"
-    },
-    {
-      "name": "GitHub镜像加速 - moeyy",
-      "url": "https://gh.api.99988866.xyz",
-      "prefix": "https://gh.api.99988866.xyz/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - moeyy - GitHub加速镜像",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
     }
   ],
-  "last_updated": "2026-12-20T19:42:06.458387",
-  "total_count": 17,
+  "last_updated": "2026-12-21T22:47:15.626729",
+  "total_count": 18,
   "available_count": 2,
-  "static_count": 6,
-  "discovered_count": 10
+  "static_count": 5,
+  "discovered_count": 11
 }
