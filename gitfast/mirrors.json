@@ -1,6 +1,54 @@
 {
   "mirrors": [
     {
+      "name": "GitHub搜索: dsh-plugin-ghproxy",
+      "url": "https://raw.githubusercontent.com/",
+      "prefix": "https://raw.githubusercontent.com/",
+      "type": "discovered",
+      "source": "github:sevastopol36/dsh-plugin-ghproxy",
+      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
+      "available": false,
+      "status_code": 404,
+      "response_time": 87.64,
+      "message": "状态码: 404"
+    },
+    {
+      "name": "GitHub镜像加速 - ghproxy.com",
+      "url": "https://ghproxy.com",
+      "prefix": "https://ghproxy.com/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
+      "available": false,
+      "status_code": 403,
+      "response_time": 148.48,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub镜像加速 - ghproxy.com",
+      "url": "https://ghproxy.com",
+      "prefix": "https://ghproxy.com/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
+      "available": false,
+      "status_code": 403,
+      "response_time": 188.92,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub搜索: dsh-plugin-ghproxy",
+      "url": "https://api.github.com/",
+      "prefix": "https://api.github.com/",
+      "type": "discovered",
+      "source": "github:sevastopol36/dsh-plugin-ghproxy",
+      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
+      "available": false,
+      "status_code": 404,
+      "response_time": 192.11,
+      "message": "状态码: 404"
+    },
+    {
       "name": "GitHub搜索: gh-proxy-next",
       "url": "https://docs.github.com/",
       "prefix": "https://docs.github.com/",
@@ -9,7 +57,31 @@
       "description": "通过搜索发现 - 来源: github:4KAForever11/gh-proxy-next",
       "available": false,
       "status_code": 404,
-      "response_time": 269.39,
+      "response_time": 213.24,
+      "message": "状态码: 404"
+    },
+    {
+      "name": "GitHub搜索: github-ghproxy-chrome",
+      "url": "https://ghproxy.com/",
+      "prefix": "https://ghproxy.com/",
+      "type": "discovered",
+      "source": "github:ekolyn/github-ghproxy-chrome",
+      "description": "通过搜索发现 - 来源: github:ekolyn/github-ghproxy-chrome",
+      "available": false,
+      "status_code": 403,
+      "response_time": 217.7,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub搜索: dsh-plugin-ghproxy",
+      "url": "https://gist.githubusercontent.com/",
+      "prefix": "https://gist.githubusercontent.com/",
+      "type": "discovered",
+      "source": "github:sevastopol36/dsh-plugin-ghproxy",
+      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
+      "available": false,
+      "status_code": 404,
+      "response_time": 371.56,
       "message": "状态码: 404"
     },
     {
@@ -21,7 +93,7 @@
       "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 382.65,
+      "response_time": 430.53,
       "message": "状态码: 403"
     },
     {
@@ -33,31 +105,7 @@
       "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 384.47,
-      "message": "状态码: 403"
-    },
-    {
-      "name": "GitHub镜像加速 - ghproxy.com",
-      "url": "https://ghproxy.com",
-      "prefix": "https://ghproxy.com/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
-      "available": false,
-      "status_code": 403,
-      "response_time": 445.71,
-      "message": "状态码: 403"
-    },
-    {
-      "name": "GitHub镜像加速 - ghproxy.com",
-      "url": "https://ghproxy.com",
-      "prefix": "https://ghproxy.com/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
-      "available": false,
-      "status_code": 403,
-      "response_time": 724.4,
+      "response_time": 482.33,
       "message": "状态码: 403"
     },
     {
@@ -69,7 +117,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1227.77,
+      "response_time": 1307.37,
       "message": "状态码: 502"
     },
     {
@@ -81,7 +129,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1425.14,
+      "response_time": 1386.59,
       "message": "状态码: 502"
     },
     {
@@ -93,7 +141,7 @@
       "description": "GitHub镜像加速 - Gitee镜像 - GitHub加速镜像",
       "available": false,
       "status_code": 404,
-      "response_time": 1972.85,
+      "response_time": 3613.09,
       "message": "状态码: 404"
     },
     {
@@ -167,11 +215,35 @@
       "status_code": null,
       "response_time": null,
       "message": "HTTPSConnectionPool(host='hub.fastgit.xyz', port=4"
+    },
+    {
+      "name": "GitHub搜索: dsh-plugin-ghproxy",
+      "url": "https://sevastopol36-ghproxy.net/",
+      "prefix": "https://sevastopol36-ghproxy.net/",
+      "type": "discovered",
+      "source": "github:sevastopol36/dsh-plugin-ghproxy",
+      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
+      "available": false,
+      "status_code": null,
+      "response_time": null,
+      "message": "HTTPSConnectionPool(host='sevastopol36-ghproxy.net"
+    },
+    {
+      "name": "GitHub搜索: github-ghproxy-chrome",
+      "url": "https://mirror.ghproxy.com/",
+      "prefix": "https://mirror.ghproxy.com/",
+      "type": "discovered",
+      "source": "github:ekolyn/github-ghproxy-chrome",
+      "description": "通过搜索发现 - 来源: github:ekolyn/github-ghproxy-chrome",
+      "available": false,
+      "status_code": null,
+      "response_time": null,
+      "message": "HTTPSConnectionPool(host='mirror.ghproxy.com', por"
     }
   ],
-  "last_updated": "2026-12-29T00:21:50.405224",
-  "total_count": 14,
+  "last_updated": "2026-12-29T21:58:14.094195",
+  "total_count": 20,
   "available_count": 0,
-  "static_count": 7,
-  "discovered_count": 7
+  "static_count": 5,
+  "discovered_count": 13
 }
