@@ -1,39 +1,39 @@
 {
   "mirrors": [
     {
-      "name": "GitHub搜索: dsh-plugin-ghproxy",
-      "url": "https://api.github.com/",
-      "prefix": "https://api.github.com/",
-      "type": "discovered",
-      "source": "github:sevastopol36/dsh-plugin-ghproxy",
-      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
-      "available": false,
-      "status_code": 404,
-      "response_time": 46.76,
-      "message": "状态码: 404"
+      "name": "GitHub镜像加速 - FastGit",
+      "url": "https://hub.fastgit.xyz",
+      "prefix": "https://hub.fastgit.xyz/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
+      "available": true,
+      "status_code": 200,
+      "response_time": 305.63,
+      "message": "可用"
     },
     {
-      "name": "GitHub搜索: apt-install-unstuck",
-      "url": "http://mirrors.edge.kernel.org/",
-      "prefix": "http://mirrors.edge.kernel.org/",
-      "type": "discovered",
-      "source": "github:jksy/apt-install-unstuck",
-      "description": "通过搜索发现 - 来源: github:jksy/apt-install-unstuck",
-      "available": false,
-      "status_code": 404,
-      "response_time": 54.17,
-      "message": "状态码: 404"
+      "name": "GitHub镜像加速 - FastGit",
+      "url": "https://hub.fastgit.xyz",
+      "prefix": "https://hub.fastgit.xyz/",
+      "type": "static",
+      "source": "unknown",
+      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
+      "available": true,
+      "status_code": 200,
+      "response_time": 466.17,
+      "message": "可用"
     },
     {
-      "name": "GitHub搜索: dsh-plugin-ghproxy",
+      "name": "GitHub搜索: MirrorProxy",
       "url": "https://raw.githubusercontent.com/",
       "prefix": "https://raw.githubusercontent.com/",
       "type": "discovered",
-      "source": "github:sevastopol36/dsh-plugin-ghproxy",
-      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
+      "source": "github:inbjo/MirrorProxy",
+      "description": "通过搜索发现 - 来源: github:inbjo/MirrorProxy",
       "available": false,
       "status_code": 404,
-      "response_time": 71.28,
+      "response_time": 42.01,
       "message": "状态码: 404"
     },
     {
@@ -45,19 +45,19 @@
       "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 339.4,
+      "response_time": 311.18,
       "message": "状态码: 403"
     },
     {
-      "name": "GitHub搜索: github-ghproxy-chrome",
-      "url": "https://ghproxy.com/",
-      "prefix": "https://ghproxy.com/",
+      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
+      "url": "https://ghproxy.net/",
+      "prefix": "https://ghproxy.net/",
       "type": "discovered",
-      "source": "github:ekolyn/github-ghproxy-chrome",
-      "description": "通过搜索发现 - 来源: github:ekolyn/github-ghproxy-chrome",
+      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
       "available": false,
       "status_code": 403,
-      "response_time": 341.57,
+      "response_time": 313.25,
       "message": "状态码: 403"
     },
     {
@@ -69,7 +69,19 @@
       "description": "GitHub镜像加速 - GitProxy - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 395.65,
+      "response_time": 352.4,
+      "message": "状态码: 403"
+    },
+    {
+      "name": "GitHub搜索: anytls-vless-reality-hysteria2-tuic-ss",
+      "url": "https://ghproxy.cn/",
+      "prefix": "https://ghproxy.cn/",
+      "type": "discovered",
+      "source": "github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "description": "通过搜索发现 - 来源: github:python-net-dev/anytls-vless-reality-hysteria2-tuic-ss",
+      "available": false,
+      "status_code": 403,
+      "response_time": 484.2,
       "message": "状态码: 403"
     },
     {
@@ -81,7 +93,7 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 460.36,
+      "response_time": 484.89,
       "message": "状态码: 403"
     },
     {
@@ -93,32 +105,8 @@
       "description": "GitHub镜像加速 - ghproxy.com - GitHub加速镜像",
       "available": false,
       "status_code": 403,
-      "response_time": 499.9,
+      "response_time": 667.22,
       "message": "状态码: 403"
-    },
-    {
-      "name": "GitHub搜索: dsh-plugin-ghproxy",
-      "url": "https://gist.githubusercontent.com/",
-      "prefix": "https://gist.githubusercontent.com/",
-      "type": "discovered",
-      "source": "github:sevastopol36/dsh-plugin-ghproxy",
-      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
-      "available": false,
-      "status_code": 404,
-      "response_time": 504.18,
-      "message": "状态码: 404"
-    },
-    {
-      "name": "GitHub搜索: apt-install-unstuck",
-      "url": "https://docs.github.com/",
-      "prefix": "https://docs.github.com/",
-      "type": "discovered",
-      "source": "github:jksy/apt-install-unstuck",
-      "description": "通过搜索发现 - 来源: github:jksy/apt-install-unstuck",
-      "available": false,
-      "status_code": 404,
-      "response_time": 960.05,
-      "message": "状态码: 404"
     },
     {
       "name": "GitHub镜像加速 - GitClone",
@@ -129,7 +117,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 981.05,
+      "response_time": 1438.22,
       "message": "状态码: 502"
     },
     {
@@ -141,7 +129,7 @@
       "description": "GitHub镜像加速 - GitClone - GitHub加速镜像",
       "available": false,
       "status_code": 502,
-      "response_time": 1261.56,
+      "response_time": 1487.39,
       "message": "状态码: 502"
     },
     {
@@ -153,7 +141,7 @@
       "description": "GitHub镜像加速 - Gitee镜像 - GitHub加速镜像",
       "available": false,
       "status_code": 404,
-      "response_time": 1720.31,
+      "response_time": 1730.29,
       "message": "状态码: 404"
     },
     {
@@ -181,18 +169,6 @@
       "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
     },
     {
-      "name": "GitHub镜像加速 - FastGit",
-      "url": "https://hub.fastgit.xyz",
-      "prefix": "https://hub.fastgit.xyz/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='hub.fastgit.xyz', port=4"
-    },
-    {
       "name": "GitHub镜像加速 - ghproxy",
       "url": "https://mirror.ghproxy.com",
       "prefix": "https://mirror.ghproxy.com/",
@@ -217,45 +193,21 @@
       "message": "HTTPSConnectionPool(host='gh.api.99988866.xyz', po"
     },
     {
-      "name": "GitHub镜像加速 - FastGit",
-      "url": "https://hub.fastgit.xyz",
-      "prefix": "https://hub.fastgit.xyz/",
-      "type": "static",
-      "source": "unknown",
-      "description": "GitHub镜像加速 - FastGit - GitHub加速镜像",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='hub.fastgit.xyz', port=4"
-    },
-    {
-      "name": "GitHub搜索: github-ghproxy-chrome",
-      "url": "https://mirror.ghproxy.com/",
-      "prefix": "https://mirror.ghproxy.com/",
+      "name": "GitHub搜索: MirrorProxy",
+      "url": "https://mirror.example.com/",
+      "prefix": "https://mirror.example.com/",
       "type": "discovered",
-      "source": "github:ekolyn/github-ghproxy-chrome",
-      "description": "通过搜索发现 - 来源: github:ekolyn/github-ghproxy-chrome",
+      "source": "github:inbjo/MirrorProxy",
+      "description": "通过搜索发现 - 来源: github:inbjo/MirrorProxy",
       "available": false,
       "status_code": null,
       "response_time": null,
-      "message": "HTTPSConnectionPool(host='mirror.ghproxy.com', por"
-    },
-    {
-      "name": "GitHub搜索: dsh-plugin-ghproxy",
-      "url": "https://sevastopol36-ghproxy.net/",
-      "prefix": "https://sevastopol36-ghproxy.net/",
-      "type": "discovered",
-      "source": "github:sevastopol36/dsh-plugin-ghproxy",
-      "description": "通过搜索发现 - 来源: github:sevastopol36/dsh-plugin-ghproxy",
-      "available": false,
-      "status_code": null,
-      "response_time": null,
-      "message": "HTTPSConnectionPool(host='sevastopol36-ghproxy.net"
+      "message": "HTTPSConnectionPool(host='mirror.example.com', por"
     }
   ],
-  "last_updated": "2026-12-30T23:56:47.730286",
-  "total_count": 21,
-  "available_count": 0,
-  "static_count": 5,
-  "discovered_count": 14
+  "last_updated": "2026-12-31T21:39:14.662697",
+  "total_count": 17,
+  "available_count": 2,
+  "static_count": 6,
+  "discovered_count": 10
 }
